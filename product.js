@@ -1,6 +1,6 @@
 async function getProductById(id) {
     try{
-        const res = await fetch(`http://localhost:5000/products/${id}`);
+        const res = await fetch(`https://backend-sigma-gilt-54.vercel.app/products/${id}`);
         const dataa = await res.json();
         const { data } = dataa;
 
