@@ -1,6 +1,6 @@
 async function getProducts() {
     try{
-        const res = await fetch("https://backend-sigma-gilt-54.vercel.app/products");
+        const res = await fetch("http://localhost:5000/products");
         const dataa = await res.json();
         const { data } = dataa;
 
